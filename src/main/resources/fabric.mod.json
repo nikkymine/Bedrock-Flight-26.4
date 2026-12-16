@@ -2,10 +2,11 @@
 	"schemaVersion": 1,
 	"id": "bedrockflight",
 	"version": "${version}",
-	"name": "Bedrock Flight",
-	"description": "Faz o voo no modo criativo do Java se comportar como o do Bedrock: parada imediata, controle vertical preciso e sem deslizar.",
+	"name": "Inertia",
+	"description": "Customizable Flight. Tune how creative flight accelerates, stops and glides, with an in-game settings screen.",
 	"authors": ["Voce"],
 	"license": "MIT",
+	"icon": "assets/bedrockflight/icon.png",
 	"environment": "client",
 	"mixins": [{ "config": "bedrockflight.mixins.json", "environment": "client" }],
 	"entrypoints": {
