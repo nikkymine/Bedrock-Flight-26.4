@@ -1,6 +1,6 @@
 {
-	"bedrockflight.config.title": "Inertia – Customizable Flight",
-	"bedrockflight.config.hint": "Parada: 0 = instantanea, 1 = desliza como no Java",
+	"bedrockflight.config.title": "Inertia – Voo Customizável",
+	"bedrockflight.config.hint": "Parada: 0 = instantanea, 1 = desliza normalmente",
 	"bedrockflight.config.enabled": "Mod ativado: %s",
 	"bedrockflight.config.keep_flying": "Continuar voando ao tocar o chao: %s",
 	"bedrockflight.config.horizontal": "Parada horizontal: %s",
