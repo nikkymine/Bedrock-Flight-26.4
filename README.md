@@ -12,11 +12,12 @@ gradle wrapper --gradle-version 9.8.0   # uma vez
 O jar fica em `build/libs/`. Coloque em `.minecraft/mods/` com Fabric Loader 0.20.1+ e Fabric API para 26.4.
 
 ## Configuracao
-`config/bedrockflight.json` (criado na primeira execucao):
+Dentro do jogo: **Mod Menu > Bedrock Flight > Configurar** (precisa do mod Mod Menu).
+Sem o Mod Menu, edite `config/bedrockflight.json`:
 - `enabled` - liga/desliga
-- `horizontalIdleFactor` - 0.0 para na hora, 1.0 = Java puro (padrao 0.25)
-- `verticalIdleFactor` - idem, para o eixo vertical (padrao 0.0)
-- `keepFlyingOnGround` - continua voando ao tocar o chao (padrao true); pule 2x para pousar
+- `keepFlyingOnGround` - continua voando ao tocar o chao; pule 2x para pousar
+- `horizontalIdleFactor`, `ascendIdleFactor`, `descendIdleFactor` - parada horizontal / ao subir / ao descer
+  (0.0 para na hora, 1.0 = Java puro; padrao 0.50)
 - `verticalSpeedMultiplier` - velocidade de subir/descer (padrao 1.0)
 
 ## Sem instalar nada: compilar no GitHub

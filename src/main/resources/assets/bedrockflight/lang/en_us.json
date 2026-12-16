@@ -1,0 +1,13 @@
+{
+	"bedrockflight.config.title": "Bedrock Flight",
+	"bedrockflight.config.hint": "Stop: 0 = instant, 1 = glides like vanilla Java",
+	"bedrockflight.config.enabled": "Mod enabled: %s",
+	"bedrockflight.config.keep_flying": "Keep flying when touching ground: %s",
+	"bedrockflight.config.horizontal": "Horizontal stop: %s",
+	"bedrockflight.config.ascend": "Ascend stop: %s",
+	"bedrockflight.config.descend": "Descend stop: %s",
+	"bedrockflight.config.speed": "Vertical speed: %sx",
+	"bedrockflight.config.reset": "Reset to defaults",
+	"bedrockflight.config.on": "Yes",
+	"bedrockflight.config.off": "No"
+}
