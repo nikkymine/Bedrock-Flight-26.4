@@ -1,4 +1,4 @@
-# Bedrock Flight (Fabric, Minecraft Java 26.4)
+# Inertia – Customizable Flight (Fabric, Minecraft Java 26.4)
 
 Mod **somente cliente** que faz o voo no criativo do Java se comportar como o do Bedrock:
 sem deslizar ao soltar as teclas e com subida/descida seca. Funciona em servidores vanilla.
