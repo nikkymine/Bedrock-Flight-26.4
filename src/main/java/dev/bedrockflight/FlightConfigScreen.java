@@ -63,7 +63,7 @@ public class FlightConfigScreen extends Screen {
 	@Override
 	public void onClose() {
 		cfg.save();
-		this.minecraft.setScreen(parent);
+		this.minecraft.gui.setScreen(parent);
 	}
 
 	private static Button toggle(int x, int y, String key, BooleanSupplier get, java.util.function.Consumer<Boolean> set) {
