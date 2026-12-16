@@ -1,6 +1,6 @@
 {
 	"bedrockflight.config.title": "Inertia – Customizable Flight",
-	"bedrockflight.config.hint": "Stop: 0 = instant, 1 = glides like vanilla Java",
+	"bedrockflight.config.hint": "0 = instant, 1 = vanilla glide",
 	"bedrockflight.config.enabled": "Mod enabled: %s",
 	"bedrockflight.config.keep_flying": "Keep flying when touching ground: %s",
 	"bedrockflight.config.horizontal": "Horizontal stop: %s",
